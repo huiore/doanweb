@@ -3,7 +3,7 @@ const mysql = require("mysql2");
 const db = mysql.createConnection({
   host: "localhost",
   user: "root",
-  password: "@", // đổi theo bạn
+  password: "", // đổi theo bạn
   database: "flight_booking"
 });
 
